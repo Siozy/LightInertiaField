@@ -1,0 +1,6 @@
+siozy\start\lightinertiafield\handlers\UseHandler.class
+siozy\start\lightinertiafield\LightInertiaField.class
+siozy\start\lightinertiafield\commands\GiveSubCommand.class
+siozy\start\lightinertiafield\config\Config.class
+siozy\start\lightinertiafield\commands\ReloadSubCommand.class
+siozy\start\lightinertiafield\item\InertiaFieldItem.class

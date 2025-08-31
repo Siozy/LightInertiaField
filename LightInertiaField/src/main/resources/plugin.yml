@@ -1,0 +1,12 @@
+name: LightInertiaField
+version: '${project.version}'
+main: siozy.start.lightinertiafield.LightInertiaField
+api-version: '1.16'
+commands:
+  lightinertiafield:
+    aliases:
+      - lif
+      - lightif
+      - linertiafield
+depend:
+  - LunaSpring

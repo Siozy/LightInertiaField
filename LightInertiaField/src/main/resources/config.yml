@@ -1,0 +1,23 @@
+items:
+  first:
+    material: DIAMOND
+    displayName: ""
+    lore: []
+    enchanted: true
+    settings:
+      radius: 10
+      setItemsCooldownTime: 15
+      useCooldown: 20
+      infinity: false
+      blockItems:
+        - ELYTRA
+messages:
+  successGive: "[player] [item] [amount]"
+  onGet: "[item] [amount]"
+  noArgs: "no args"
+  reloaded: "reloaded"
+  onUse: "[item] [nearbyPlayers]"
+  onPlayerUse: "[player] [item]"
+  noPlayerNearBy: "В радиусе нет игроков"
+  onCooldown: "[cooldown] left"
+  playerNotFound: "[input]"
